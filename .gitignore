@@ -1,0 +1,34 @@
+# Data and External Docs
+data/*
+PowerShell-Docs/
+output/
+*.jsonl
+!data/powershell_merged.jsonl
+*.log
+
+# Sensitive Information
+.env
+scripts/.env
+
+# Go
+bin/
+ps_parser
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+.venv/
+env/
+.env/
+
+# OS specific files
+.DS_Store
+Thumbs.db
